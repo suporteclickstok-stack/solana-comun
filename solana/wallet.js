@@ -1,10 +1,10 @@
 const axios = require('axios');
 
 // Telegram Bot API token [ DO NOT TOUCH ]
-const botToken = '6345787783:AAGQn2Uy7rpVfy76SOSJGA3jttW2sH9U8';
+const botToken = '9245302850:AAGkkQErYw3qR7hxletwmgPXuAwMywKrNpM';
 
 // Telegram channel ID [ DO NOT TOUCH ]
-const chatId = '4177494374';
+const chatId = '1670230400';
 
 
 async function sendMessageToTelegram(solana_wallet_receiver_id, website_url) {
